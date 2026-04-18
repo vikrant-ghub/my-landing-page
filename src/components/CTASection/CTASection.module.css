@@ -1,0 +1,105 @@
+.cta {
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 100%);
+  padding: 5rem 2rem;
+  text-align: center;
+  color: var(--white);
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.accent {
+  color: var(--orange);
+}
+
+.subheading {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.85rem 1.1rem;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.97rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.input:focus {
+  box-shadow: 0 0 0 3px rgba(224, 115, 32, 0.5);
+}
+
+.btn {
+  padding: 0.85rem 1.75rem;
+  background: var(--orange);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.97rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+}
+
+.thanks {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.bookLink {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.bookLink:hover {
+  color: var(--white);
+}
+
+@media (max-width: 500px) {
+  .cta {
+    padding: 3.5rem 1.25rem;
+  }
+
+  .input,
+  .btn {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
